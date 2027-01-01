@@ -30,7 +30,7 @@ dev = [
     "import-linter>=2.17",
     "mypy>=2.4.1",
     "pytest>=9.2.0",
-    "pytest-codspeed>=5.0.4",
+    "pytest-codspeed>=5.1.0",
     "ruff>=0.17.4",
     "time-machine>=3.6.0",
 ]
